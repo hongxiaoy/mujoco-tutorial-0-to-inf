@@ -100,61 +100,61 @@ extra_css:
 nav:
   - 首页: index.md
   - 1. CORE 基础仿真:
-      - 00. 章节大纲: 01-CORE\CORE-000.md
-      - 01. 安装 MuJoCo: 01-CORE\CORE-001.md
-      - 02. 加载 MuJoCo 仿真模型: 01-CORE\CORE-002.md
-      - 03. 创建 MuJoCo 仿真数据: 01-CORE\CORE-003.md
-      - 04. 可视化 MuJoCo 仿真环境: 01-CORE\CORE-004.md
-      - 05. 执行单步物理仿真: 01-CORE\CORE-005.md
-      - 06. 构建物理仿真循环: 01-CORE\CORE-006.md
-      - 07. 启动被动 Viewer: 01-CORE\CORE-007.md
-      - 08. 判断 Viewer 窗口运行状态: 01-CORE\CORE-008.md
-      - 09. 同步可视化状态: 01-CORE\CORE-009.md
-      - 10. 控制仿真运行速度: 01-CORE\CORE-010.md
-      - P01. 构建完整的交互式 MuJoCo 仿真程序: 01-CORE\CORE-P001.md
+      - 00. 章节大纲: 01-CORE/CORE-000.md
+      - 01. 安装 MuJoCo: 01-CORE/CORE-001.md
+      - 02. 加载 MuJoCo 仿真模型: 01-CORE/CORE-002.md
+      - 03. 创建 MuJoCo 仿真数据: 01-CORE/CORE-003.md
+      - 04. 可视化 MuJoCo 仿真环境: 01-CORE/CORE-004.md
+      - 05. 执行单步物理仿真: 01-CORE/CORE-005.md
+      - 06. 构建物理仿真循环: 01-CORE/CORE-006.md 
+      - 07. 启动被动 Viewer: 01-CORE/CORE-007.md
+      - 08. 判断 Viewer 窗口运行状态: 01-CORE/CORE-008.md
+      - 09. 同步可视化状态: 01-CORE/CORE-009.md
+      - 10. 控制仿真运行速度: 01-CORE/CORE-010.md
+      - P01. 构建完整的交互式 MuJoCo 仿真程序: 01-CORE/CORE-P001.md
   - 2. MJCF 仿真环境建模:
       - 2.1 MJCF 基础场景建模:
-        - 01. 认识 MJCF 文件: 02-MJCF\MJCF-001.md
-        - 02. 定义仿真全局参数: 02-MJCF\MJCF-002.md
-        - 03. 定义世界环境: 02-MJCF\MJCF-003.md
-        - 04. 创建几何物体: 02-MJCF\MJCF-004.md
-        - 05. 定义几何物体的位置: 02-MJCF\MJCF-005.md
-        - 06. 定义几何物体的尺寸: 02-MJCF\MJCF-006.md
-        - 07. 定义几何物体的颜色: 02-MJCF\MJCF-007.md
-        - 08. 定义几何物体的朝向: 02-MJCF\MJCF-008.md
-        - P01. 构建基础静态场景: 02-MJCF\MJCF-P001.md
+        - 01. 认识 MJCF 文件: 02-MJCF/MJCF-001.md
+        - 02. 定义仿真全局参数: 02-MJCF/MJCF-002.md
+        - 03. 定义世界环境: 02-MJCF/MJCF-003.md
+        - 04. 创建几何物体: 02-MJCF/MJCF-004.md
+        - 05. 定义几何物体的位置: 02-MJCF/MJCF-005.md
+        - 06. 定义几何物体的尺寸: 02-MJCF/MJCF-006.md
+        - 07. 定义几何物体的颜色: 02-MJCF/MJCF-007.md
+        - 08. 定义几何物体的朝向: 02-MJCF/MJCF-008.md
+        - P01. 构建基础静态场景: 02-MJCF/MJCF-P001.md
       - 2.2 刚体与关节建模:
-        - 09. 创建刚体: 02-MJCF\MJCF-009.md
-        - 10. 理解刚体与几何体的关系: 02-MJCF\MJCF-010.md
-        - 11. 创建自由关节: 02-MJCF\MJCF-011.md
-        - 12. 创建旋转关节: 02-MJCF\MJCF-012.md
-        - 13. 创建滑动关节: 02-MJCF\MJCF-013.md
-        - 14. 创建球形关节: 02-MJCF\MJCF-014.md
-        - 15. 定义关节运动轴: 02-MJCF\MJCF-015.md
-        - 16. 定义关节运动范围: 02-MJCF\MJCF-016.md
-        - 17. 构建刚体层级结构: 02-MJCF\MJCF-017.md
-        - 18. 定义关节阻尼: 02-MJCF\MJCF-018.md
-        - 19. 定义参考位置与标记点: 02-MJCF\MJCF-019.md
-        - P02. 构建单摆仿真环境: 02-MJCF\MJCF-P002.md
-        - P03. 构建双摆仿真环境: 02-MJCF\MJCF-P003.md
-        - P04. 构建双关节机械臂: 02-MJCF\MJCF-P004.md
+        - 09. 创建刚体: 02-MJCF/MJCF-009.md
+        - 10. 理解刚体与几何体的关系: 02-MJCF/MJCF-010.md
+        - 11. 创建自由关节: 02-MJCF/MJCF-011.md
+        - 12. 创建旋转关节: 02-MJCF/MJCF-012.md
+        - 13. 创建滑动关节: 02-MJCF/MJCF-013.md
+        - 14. 创建球形关节: 02-MJCF/MJCF-014.md
+        - 15. 定义关节运动轴: 02-MJCF/MJCF-015.md
+        - 16. 定义关节运动范围: 02-MJCF/MJCF-016.md
+        - 17. 构建刚体层级结构: 02-MJCF/MJCF-017.md
+        - 18. 定义关节阻尼: 02-MJCF/MJCF-018.md
+        - 19. 定义参考位置与标记点: 02-MJCF/MJCF-019.md
+        - P02. 构建单摆仿真环境: 02-MJCF/MJCF-P002.md
+        - P03. 构建双摆仿真环境: 02-MJCF/MJCF-P003.md
+        - P04. 构建双关节机械臂: 02-MJCF/MJCF-P004.md
       - 2.3 物理属性建模:
-        - 20. 定义物体的质量: 02-MJCF\MJCF-020.md
-        - 21. 定义物体的密度: 02-MJCF\MJCF-021.md
-        - 22. 定义刚体的惯性: 02-MJCF\MJCF-022.md
-        - 23. 定义物体摩擦的属性: 02-MJCF\MJCF-023.md
-        - 24. 定义碰撞过滤规则: 02-MJCF\MJCF-024.md
-        - 25. 分离视觉体与碰撞体: 02-MJCF\MJCF-025.md
-        - P05. 构建具有完整物理属性的操作物体: 02-MJCF\MJCF-P005.md
+        - 20. 定义物体的质量: 02-MJCF/MJCF-020.md
+        - 21. 定义物体的密度: 02-MJCF/MJCF-021.md
+        - 22. 定义刚体的惯性: 02-MJCF/MJCF-022.md
+        - 23. 定义物体摩擦的属性: 02-MJCF/MJCF-023.md
+        - 24. 定义碰撞过滤规则: 02-MJCF/MJCF-024.md
+        - 25. 分离视觉体与碰撞体: 02-MJCF/MJCF-025.md
+        - P05. 构建具有完整物理属性的操作物体: 02-MJCF/MJCF-P005.md
       - 2.4 外部资产与场景外观:
-        - 26. 定义外部资源: 02-MJCF\MJCF-026.md
-        - 27. 导入三维网格模型: 02-MJCF\MJCF-027.md
-        - 28. 调整三维模型尺度: 02-MJCF\MJCF-028.md
-        - 29. 定义纹理: 02-MJCF\MJCF-029.md
-        - 30. 定义材质: 02-MJCF\MJCF-030.md
-        - 31. 定义光源: 02-MJCF\MJCF-031.md
-        - 32. 定义相机: 02-MJCF\MJCF-032.md
-        - 33. 定义全局视觉属性: 02-MJCF\MJCF-033.md
-        - P06. 构建真实桌面操作场景: 02-MJCF\MJCF-P006.md
+        - 26. 定义外部资源: 02-MJCF/MJCF-026.md
+        - 27. 导入三维网格模型: 02-MJCF/MJCF-027.md
+        - 28. 调整三维模型尺度: 02-MJCF/MJCF-028.md
+        - 29. 定义纹理: 02-MJCF/MJCF-029.md
+        - 30. 定义材质: 02-MJCF/MJCF-030.md
+        - 31. 定义光源: 02-MJCF/MJCF-031.md
+        - 32. 定义相机: 02-MJCF/MJCF-032.md
+        - 33. 定义全局视觉属性: 02-MJCF/MJCF-033.md
+        - P06. 构建真实桌面操作场景: 02-MJCF/MJCF-P006.md
       - 2.5 模块化与工程化建模:
-        - 34. 定义默认属性: 02-MJCF\MJCF-034.md
+        - 34. 定义默认属性: 02-MJCF/MJCF-034.md
