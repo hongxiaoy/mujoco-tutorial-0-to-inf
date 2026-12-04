@@ -1,0 +1,20 @@
+/* 左侧导航：保留原始分组样式，仅增加缩进 */
+@media screen and (min-width: 76.25em) {
+    .md-sidebar--primary
+    .md-nav--primary
+    .md-nav[data-md-level="2"] > .md-nav__list {
+        padding-left: 2.0rem;
+    }
+
+    .md-sidebar--primary
+    .md-nav--primary
+    .md-nav[data-md-level="3"] > .md-nav__list {
+        padding-left: 2.0rem;
+    }
+
+    .md-sidebar--primary
+    .md-nav--primary
+    .md-nav[data-md-level="4"] > .md-nav__list {
+        padding-left: 2.0rem;
+    }
+}

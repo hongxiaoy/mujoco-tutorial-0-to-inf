@@ -1,0 +1,7 @@
+site/
+.cache/
+__pycache__/
+.venv/
+.idea/
+.vscode/
+.DS_Store

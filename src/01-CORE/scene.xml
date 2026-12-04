@@ -1,0 +1,212 @@
+<mujoco model="tabletop_scene">
+
+    <compiler angle="degree"/>
+
+    <!-- MJCF-002：全局物理参数 -->
+    <option timestep="0.002"
+            gravity="0 0 -9.81"/>
+
+    <!-- MJCF-033：全局视觉属性 -->
+    <visual>
+        <global offwidth="1280"
+                offheight="720"
+                azimuth="135"
+                elevation="-25"/>
+
+        <quality shadowsize="2048"
+                 offsamples="4"/>
+
+        <headlight active="0"/>
+
+        <map znear="0.01"
+             zfar="50"/>
+    </visual>
+
+    <!-- 外部资产与视觉资源 -->
+    <asset>
+
+        <!-- MJCF-027、028：网格与尺度 -->
+        <mesh name="block_mesh"
+              file="assets/cube.obj"
+              scale="0.3 0.3 0.3"/>
+
+        <!-- MJCF-029：纹理 -->
+        <texture name="floor_texture"
+                 type="2d"
+                 builtin="checker"
+                 rgb1="0.25 0.25 0.25"
+                 rgb2="0.35 0.35 0.35"
+                 width="512"
+                 height="512"/>
+
+        <!-- MJCF-030：材质 -->
+        <material name="floor_material"
+                  texture="floor_texture"
+                  texrepeat="2 2"
+                  texuniform="true"
+                  reflectance="0"/>
+
+        <material name="table_material"
+                  rgba="0.65 0.48 0.32 1"
+                  specular="0.1"
+                  shininess="0.2"/>
+
+        <material name="block_material"
+                  rgba="0.8 0.25 0.2 1"
+                  specular="0.1"/>
+
+        <material name="ball_material"
+                  rgba="0.2 0.5 0.8 1"
+                  specular="0.3"/>
+
+        <material name="cylinder_material"
+                  rgba="0.25 0.65 0.35 1"
+                  specular="0.2"/>
+
+    </asset>
+
+    <worldbody>
+
+        <!-- MJCF-031：主光源 -->
+        <light name="key_light"
+               directional="true"
+               pos="-1 -1 3"
+               dir="1 1 -2.26"
+               ambient="0.15 0.15 0.15"
+               diffuse="0.65 0.65 0.65"
+               specular="0.2 0.2 0.2"
+               castshadow="true"/>
+
+        <!-- 辅助光源 -->
+        <light name="fill_light"
+               directional="true"
+               pos="1 1 2"
+               dir="-1 -1 -1.26"
+               diffuse="0.2 0.2 0.2"
+               specular="0 0 0"
+               castshadow="false"/>
+
+        <!-- 地面 -->
+        <geom name="floor"
+              type="plane"
+              size="3 3 0.1"
+              material="floor_material"
+              friction="0.8 0.005 0.0001"/>
+
+        <!-- 静态桌子 -->
+        <body name="table"
+              pos="0 0 0.74">
+
+            <!-- 桌面 -->
+            <geom name="tabletop"
+                  type="box"
+                  size="0.8 0.4 0.02"
+                  pos="0 0 -0.02"
+                  material="table_material"
+                  friction="0.6 0.005 0.0001"/>
+
+            <!-- 四条桌腿 -->
+            <geom name="leg_1"
+                  type="box"
+                  size="0.025 0.025 0.35"
+                  pos="0.72 0.32 -0.39"
+                  material="table_material"/>
+
+            <geom name="leg_2"
+                  type="box"
+                  size="0.025 0.025 0.35"
+                  pos="0.72 -0.32 -0.39"
+                  material="table_material"/>
+
+            <geom name="leg_3"
+                  type="box"
+                  size="0.025 0.025 0.35"
+                  pos="-0.72 0.32 -0.39"
+                  material="table_material"/>
+
+            <geom name="leg_4"
+                  type="box"
+                  size="0.025 0.025 0.35"
+                  pos="-0.72 -0.32 -0.39"
+                  material="table_material"/>
+
+        </body>
+
+        <!-- 动态木块 -->
+        <body name="block"
+              pos="-0.35 0 0.85">
+
+            <freejoint name="block_joint"/>
+
+            <!-- MJCF-025：视觉体 -->
+            <geom name="block_visual"
+                  type="mesh"
+                  mesh="block_mesh"
+                  material="block_material"
+                  group="1"
+                  contype="0"
+                  conaffinity="0"
+                  mass="0"/>
+
+            <!-- MJCF-025：碰撞体 -->
+            <geom name="block_collision"
+                  type="box"
+                  size="0.03 0.03 0.03"
+                  group="2"
+                  rgba="1 0.5 0.1 0.4"
+                  mass="0.12"
+                  friction="0.6 0.005 0.0001"/>
+
+        </body>
+
+        <!-- 动态球体 -->
+        <body name="ball"
+              pos="0 0 0.85">
+
+            <freejoint name="ball_joint"/>
+
+            <geom name="ball_geom"
+                  type="sphere"
+                  size="0.04"
+                  material="ball_material"
+                  mass="0.08"
+                  friction="0.5 0.005 0.0001"/>
+
+        </body>
+
+        <!-- 动态圆柱体 -->
+        <body name="cylinder"
+              pos="0.35 0 0.9">
+
+            <freejoint name="cylinder_joint"/>
+
+            <geom name="cylinder_geom"
+                  type="cylinder"
+                  size="0.03 0.06"
+                  material="cylinder_material"
+                  mass="0.15"
+                  friction="0.6 0.005 0.0001"/>
+
+        </body>
+
+        <!-- MJCF-032：俯视相机 -->
+        <camera name="top_camera"
+                pos="0 0 2.5"
+                quat="1 0 0 0"
+                fovy="45"/>
+
+        <!-- 正面相机 -->
+        <camera name="front_camera"
+                pos="0 -2 1"
+                euler="90 0 0"
+                fovy="45"/>
+
+        <!-- 斜视相机 -->
+        <camera name="oblique_camera"
+                pos="0 -1.5 2.24"
+                euler="45 0 0"
+                fovy="45"/>
+
+    </worldbody>
+
+</mujoco>
