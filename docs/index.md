@@ -1,17 +1,120 @@
-# Welcome to MkDocs
+---
+hide:
+  - navigation
+  - toc
+---
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+[开始学习](01-CORE/CORE-000.md){ .md-button .md-button--primary }
 
-## Commands
+[GitHub 仓库](https://github.com/hongxiaoy/mujoco-tutorial-0-to-inf){ .md-button }
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+# MuJoCo: From 0 to ∞
 
-## Project layout
+**从最小知识单元出发，构建无限仿真可能。**
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+*From Atomic Knowledge to Infinite Possibilities.*
+
+---
+
+## 为什么编写这套教程？
+
+MuJoCo 是一个强大的物理仿真引擎，在机器人学、强化学习和具身智能等领域得到了广泛应用。
+
+然而，对于初学者而言，从了解 MuJoCo 到能够独立构建仿真环境，往往存在一条较为陡峭的学习曲线。
+
+许多教程直接从一个完整的仿真程序开始，其中包含模型加载、物理计算、状态更新、可视化和机器人控制等多个知识点。对于尚未掌握这些基础知识的学习者而言，理解整个程序本身就成为了一项困难的任务。
+
+这套教程希望尝试一种不同的学习方式：
+
+**不从复杂的程序开始，而是从构成复杂程序的最小知识单元开始。**
+
+## 我们的教学理念
+
+### 原子化学习 · Atomic Learning
+
+将复杂的知识体系拆解为相对独立、粒度足够小的知识单元，我们将其称为**知识原子（Knowledge Atom）**。
+
+每一个知识原子聚焦于一个明确的知识点、一项具体的技能，或者一个核心 API。
+
+学习者不需要一次性理解整个仿真系统，而是可以逐步掌握构成系统的基本元素。
+
+### 渐进式学习 · Progressive Learning
+
+知识的学习应当建立在已经掌握的知识之上。
+
+每一篇教程尽可能只引入少量的新知识，并复用前面已经学习过的内容。
+
+通过这种方式，将陡峭的学习曲线转化为一系列平缓、可持续的学习过程。
+
+### 组合式学习 · Compositional Learning
+
+复杂的程序并不意味着复杂的学习过程。
+
+当我们掌握了足够多的基础知识原子之后，就可以通过不同的组合方式，实现更加复杂的功能。
+
+从加载一个模型，到构建一个仿真环境；从控制一个关节，到完成一个机器人操作任务。
+
+知识原子是有限的，而知识组合所产生的可能性是无限的。
+
+### 实践驱动 · Practice-Oriented Learning
+
+本教程并不试图重新讲解完整的机器人学理论，而是关注如何将 MuJoCo 作为一个工具，应用于实际的机器人仿真、算法开发和科学研究。
+
+每一个知识点都尽可能通过简洁、明确、可运行的代码进行解释。
+
+我们希望学习者不仅知道一个功能是什么，更能够理解如何使用它，以及如何将它应用于自己的研究和工程实践中。
+
+## 从 0 到 ∞
+
+这里的 0，代表学习的起点。
+
+这里的 ∞，代表知识组合、工程实践与科学探索的无限可能。
+
+本教程不是一份简单的 API 使用手册，也不是一个固定的项目复现指南，而是一个持续积累、不断扩展的 MuJoCo 知识体系。
+
+我们从最基础的安装、模型加载与仿真步进开始，逐渐学习场景建模、物理属性、视觉感知、机器人控制等知识，并最终将这些知识应用于更加复杂的仿真任务。
+
+## 适合哪些学习者？
+
+- 希望从零开始学习 MuJoCo 的初学者。
+- 从事机器人学与具身智能研究的学生和科研人员。
+- 希望利用物理仿真开展算法开发与实验验证的开发者。
+- 已经使用 MuJoCo，但希望系统性梳理相关知识的学习者。
+
+## 一个持续生长的知识库
+
+本教程将以开源知识库的形式持续更新。
+
+随着新的知识原子不断加入，已有的知识将形成更加丰富的连接，并逐渐构建出完整的机器人仿真知识体系。
+
+希望这套教程能够降低 MuJoCo 的学习门槛，让更多学习者将时间投入真正有价值的工程实践与科学探索之中。
+
+---
+
+**Start from zero. Learn atom by atom. Build without limits.**
+
+```mermaid
+flowchart TD
+    A["知识原子 · Knowledge Atoms"]
+
+    A --> B1["模型加载"]
+    A --> B2["仿真步进"]
+    A --> B3["状态读取"]
+    A --> B4["控制输入"]
+
+    B1 --> C1["仿真环境构建"]
+    B2 --> C1
+    B3 --> C2["机器人运动控制"]
+    B4 --> C2
+
+    C1 --> D["综合仿真系统"]
+    C2 --> D
+
+    D --> E1["机器人学"]
+    D --> E2["强化学习"]
+    D --> E3["具身智能"]
+
+    E1 --> F["∞ Infinite Possibilities"]
+    E2 --> F
+    E3 --> F
+```

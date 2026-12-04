@@ -2,9 +2,9 @@
 site_name: MuJoCo 从入门到实战
 site_description: 面向机器人仿真与具身智能的模块化学习教程
 
-site_url: https://hongxiaoy.github.io/mujoco-tutorial/
-repo_url: https://github.com/hongxiaoy/mujoco-tutorial
-repo_name: hongxiaoy/mujoco-tutorial
+site_url: https://hongxiaoy.github.io/mujoco-tutorial-0-to-inf/
+repo_url: https://github.com/hongxiaoy/mujoco-tutorial-0-to-inf
+repo_name: hongxiaoy/mujoco-tutorial-0-to-inf
 
 
 
